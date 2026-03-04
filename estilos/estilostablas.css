@@ -1,0 +1,58 @@
+
+table{
+    border-collapse: collapse;
+    width: 50%;
+    margin: auto;
+}
+
+tr,td, table {
+    border: 1px solid black;
+}
+
+tr{
+    height: 40px;
+}
+
+td{
+    width: 80px;
+    text-align: center;
+}
+
+#c1{
+    background-color: peachpuff;
+
+}
+#c2{
+    background-color: blue;
+}
+
+#c3{
+    background-color: aquamarine;
+}
+#c4{
+    background-color: burlywood;
+}
+
+#c5{
+    background-color: cornflowerblue;
+}
+#c6,
+#encabezado2{
+    background-color: crimson;
+}
+#c7{
+    background-color: darkslategrey;
+}
+#c8{
+    background-color: white;
+}
+h5{
+    text-align: center;
+}
+#enlace2{
+    text-align: start;
+}
+#enlace3{
+    text-align: start;
+}
+

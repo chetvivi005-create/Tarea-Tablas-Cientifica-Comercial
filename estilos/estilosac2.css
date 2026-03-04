@@ -1,0 +1,23 @@
+
+
+table{
+    border-collapse: collapse;
+    width: 50%;
+    margin: auto;
+}
+
+tr,td, table {
+    border: 1px solid black;
+}
+
+tr{
+    height: 60px;
+}
+
+td{
+    width: 300px ;
+    text-align: center;
+}
+
+
+
